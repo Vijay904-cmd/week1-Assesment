@@ -1,5 +1,5 @@
 
-# Week 1 Assessment - Python & Data Engineering
+# Week 1 Assessment - Python 
 
 ## Setup Instructions
 1. Clone the repository and navigate into the project directory: `cd week1-assessment`
@@ -15,5 +15,4 @@
 4. **Data Cleaning Integrity:** Imputing missing salaries with the dataset median (INR 56,000) and dropping duplicate records preserved central salary distribution without distortion.
 5. **Assessment Scoring Trend:** Adding 5 grace marks via NumPy broadcasting and applying weighted scoring (`np.dot`) placed Student 3 highest at 96.3 and Student 2 lowest at 73.6.
 
-# Week 1 Assement (Main Branch)
 
